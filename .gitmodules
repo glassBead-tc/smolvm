@@ -1,9 +1,9 @@
 [submodule "libkrun"]
-	path = libkrun
+	path = smolvm/libkrun
 	url = git@github.com:smol-machines/libkrun.git
 [submodule "libkrunfw"]
-	path = libkrunfw
+	path = smolvm/libkrunfw
 	url = git@github.com:smol-machines/libkrunfw.git
 [submodule "smolvm-sdk"]
-	path = smolvm-sdk
+	path = smolvm/smolvm-sdk
 	url = git@github.com:smol-machines/smolvm-sdk.git
